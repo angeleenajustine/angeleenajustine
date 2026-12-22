@@ -4,11 +4,12 @@
   </a>
 </p>
 
+**finals season is hitting... will get back to working on projects as soon as im done!**
+
 <!--
 **angeleenajustine/angeleenajustine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
-
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
